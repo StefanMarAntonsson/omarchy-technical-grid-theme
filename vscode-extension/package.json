@@ -1,0 +1,20 @@
+{
+    "name": "theme-technicalgrid",
+    "displayName": "Technical Grid",
+    "description": "Technical Grid color theme for VS Code",
+    "publisher": "local",
+    "version": "1.0.0",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": ["Themes"],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Technical Grid",
+                "uiTheme": "vs-dark",
+                "path": "./themes/technicalgrid-color-theme.json"
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+# Technical Grid. Semantic names mirror Omarchy's theme color system;
+# the color0-15 ANSI slots are kept for tools that still read them.
+#
+# Source palette (from the wallpaper):
+#   background #161513  subtle grid #2F2A22  secondary lines #5F5345
+#   primary lines/logo #857764  brighter line highlights #897B67
+#   orange accents #AA471D
+mode = "dark"
+
+# UI Colors (extended)
+accent = "#AA471D"
+
+# Hyprland window borders. A theme installed from a git repo cannot ship
+# hyprland.lua (Omarchy drops any *.lua), so the borders are set here and
+# picked up by default/themed/hyprland.lua.tpl. Without the inactive key
+# Omarchy falls back to a generic grey, not this theme's grid colour.
+hyprland_active_border = "#AA471D"
+hyprland_inactive_border = "#2F2A22"
+
+cursor = "#C4B5A0"
+
+# Primary colors
+foreground = "#C4B5A0"
+background = "#161513"
+
+# Selection colors
+selection_foreground = "#C4B5A0"
+selection_background = "#2F2A22"
+
+# Background shades
+bg = "#161513"
+lighter_bg = "#2F2A22"
+dark_bg = "#100F0E"
+darker_bg = "#0A0908"
+
+# Foreground shades
+fg = "#C4B5A0"
+light_fg = "#CFC1AD"
+bright_fg = "#DCD0BE"
+dark_fg = "#857764"
+muted = "#5F5345"
+selection = "#2F2A22"
+
+# Line work lifted straight from the wallpaper
+grid_line = "#2F2A22"
+line = "#5F5345"
+line_primary = "#857764"
+line_bright = "#897B67"
+
+# Accent hues
+red = "#C2503F"
+green = "#7C8558"
+yellow = "#BE9F5C"
+blue = "#6F8199"
+magenta = "#9E7A85"
+cyan = "#6A8A80"
+# #AA471D is reserved for UI chrome (borders/badges/fills); this readable
+# tint of it is what syntax + body text use.
+orange = "#C96A2B"
+brown = "#8A6A4A"
+
+# Bright hues
+bright_red = "#D46A57"
+bright_green = "#949D6C"
+bright_yellow = "#D2B676"
+bright_blue = "#8799B0"
+bright_magenta = "#B08B96"
+bright_cyan = "#82A296"
+
+# Normal colors (ANSI 0-7)
+color0 = "#161513"
+color1 = "#C2503F"
+color2 = "#7C8558"
+color3 = "#BE9F5C"
+color4 = "#6F8199"
+color5 = "#9E7A85"
+color6 = "#6A8A80"
+color7 = "#C4B5A0"
+
+# Bright colors (ANSI 8-15)
+color8 = "#5F5345"
+color9 = "#D46A57"
+color10 = "#949D6C"
+color11 = "#D2B676"
+color12 = "#8799B0"
+color13 = "#B08B96"
+color14 = "#82A296"
+color15 = "#DCD0BE"
